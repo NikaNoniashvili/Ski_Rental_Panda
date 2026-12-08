@@ -17,7 +17,7 @@
 
         .main-nav a:hover,
         .main-nav a.active {
-            color: var(--blue-accent);
+            color: #fff; /* ხის ფონზე თეთრი ჩანს უკეთ */
         }
 
     .main-nav a.active {
@@ -50,6 +50,12 @@
             padding: 12px 0;
             border-bottom: 1px solid #f0f0f0;
         }
+
+            /* ჩამოშლილი მენიუს ფონი თეთრია, ამიტომ აქ ისევ ლურჯი */
+            .main-nav a:hover,
+            .main-nav a.active {
+                color: var(--blue-accent);
+            }
 
             .main-nav a:last-child {
                 border-bottom: none;

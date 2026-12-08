@@ -6,11 +6,15 @@
    ენა         -> components/lang-switch.css
    ============================================ */
 .site-header {
-    border-bottom: 1px solid #e8edf3;
+    border-bottom: 1px solid #7a4a2c;
     position: sticky;
     top: 0;
-    background: #fff;
     z-index: 100;
+    /* ხის ფონი: ბოჭკოები + ფიცრების ნაკერები + ძირითადი ფერი */
+    background-color: #aa6f4e;
+    background-image:
+        repeating-linear-gradient(90deg, transparent 0 318px, rgba(70,38,16,.35) 318px 320px),
+        repeating-linear-gradient(90deg, rgba(255,255,255,.06) 0 2px, rgba(0,0,0,.05) 2px 5px, transparent 5px 9px, rgba(0,0,0,.04) 9px 11px, transparent 11px 17px);
 }
 
 .header-inner {
