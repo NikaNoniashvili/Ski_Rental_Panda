@@ -49,9 +49,9 @@ function renderHeader() {
             <div class="container header-inner">
                 <a class="logo" href="/">
                     <img src="/favicon.ico" alt="Logo" style="width:48px;height:48px;margin-right:10px;" />
-                    <span class="logo-text" style="display:flex;flex-direction:row;align-items:center;gap:6px;">
+                    <span class="logo-text">
+                        <span class="ski-rental">SKI RENT</span>
                         <span class="panda">PANDA</span>
-                        <span class="ski-rental">SKI RENTAL</span>
                     </span>
                 </a>
                 
@@ -71,12 +71,12 @@ function renderHeader() {
                 
                 <div class="lang-switch">
                     <button class="lang-btn" id="langBtn">
-                        <span>🌐</span> Ka • En • Ru
+                        <span class="lang-globe">🌐</span><span class="lang-all"> Ka • En • Ru</span><span class="lang-current">${currentLang.toUpperCase()}</span><span class="lang-arrow">▾</span>
                     </button>
                     <div class="lang-menu" id="langMenu">
-                        <button class="lang-item" data-lang="ka">Ka - ქართული</button>
-                        <button class="lang-item" data-lang="en">En - English</button>
-                        <button class="lang-item" data-lang="ru">Ru - Русский</button>
+                        <button class="lang-item${currentLang === 'ka' ? ' is-current' : ''}" data-lang="ka">Ka - ქართული</button>
+                        <button class="lang-item${currentLang === 'en' ? ' is-current' : ''}" data-lang="en">En - English</button>
+                        <button class="lang-item${currentLang === 'ru' ? ' is-current' : ''}" data-lang="ru">Ru - Русский</button>
                     </div>
                 </div>
             </div>

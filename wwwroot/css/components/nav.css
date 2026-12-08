@@ -44,6 +44,7 @@
         .main-nav.mobile-open {
             max-height: 300px;
             padding: 16px 24px;
+            box-shadow: 0 12px 24px rgba(14,42,71,.18);
         }
 
         .main-nav a {

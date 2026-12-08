@@ -15,26 +15,24 @@
     }
 
 .logo-text {
-    font-weight: 800;
-    font-size: 16px;
-    line-height: 1.2;
+    /* ერთ ხაზზე: SKI RENT PANDA (როგორც მაღაზიის აბრაზე) */
     display: flex;
+    flex-direction: row;
     align-items: center;
-    gap: 8px;
-    flex-direction: column;
+    gap: 0.45em;
+    font-family: 'Trajan Pro', 'Cinzel', Georgia, 'Times New Roman', serif;
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: 1px;
+    line-height: 1.2;
 }
 
-    .logo-text .panda {
-        display: block;
-        color: #FF1493;
-        font-weight: 700;
-    }
-
+    .logo-text .panda,
     .logo-text .ski-rental {
         display: block;
-        color: #FFD700;
-        font-size: 14px;
-        font-weight: 700;
+        color: #fff;
+        /* ცივი თეთრი შუქი */
+        text-shadow: 0 0 3px rgba(255,255,255,.95), 0 0 8px rgba(214,232,255,.85), 0 0 18px rgba(170,205,255,.65);
     }
 
     .logo-text small {
@@ -52,7 +50,8 @@
 @media (max-width: 768px) {
     .logo {
         order: 1;
-        flex: 1 1 100%;
+        flex: 1 1 auto;
+        min-width: 0;
     }
 }
 
@@ -64,6 +63,13 @@
     }
 
     .logo-text {
-        font-size: 14px !important;
+        font-size: 13px !important;
+        letter-spacing: .5px;
+    }
+}
+
+@media (max-width: 360px) {
+    .logo-text {
+        font-size: 11px !important;
     }
 }

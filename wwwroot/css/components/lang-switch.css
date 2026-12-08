@@ -79,8 +79,117 @@
         border-radius: 0 0 6px 6px;
     }
 
+/* ---------- ტელეფონი (Header-ის მარჯვენა მხარეს: ენა + ჰამბურგერი) ---------- */
+/* ღილაკის ახალი ნაწილები: დესკტოპზე ჩანს მხოლოდ "🌐 Ka • En • Ru" */
+.lang-current,
+.lang-arrow {
+    display: none;
+}
+
 @media (max-width: 768px) {
     .lang-switch {
-        order: 3;
+        order: 2;
+    }
+
+    /* ღილაკი: 🌐 KA ▾ */
+    .lang-switch .lang-btn {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        padding: 8px 12px;
+        font-size: 13px;
+        border-radius: 999px;
+        box-shadow: 0 2px 6px rgba(0,0,0,.15);
+    }
+
+    .lang-all {
+        display: none;
+    }
+
+    .lang-current {
+        display: inline;
+        font-weight: 700;
+        letter-spacing: .5px;
+    }
+
+    .lang-arrow {
+        display: inline;
+        font-size: 10px;
+        transition: transform .25s ease;
+    }
+
+    .lang-switch:has(.lang-menu.show) .lang-arrow {
+        transform: rotate(180deg);
+    }
+
+    /* ჩამოშლადი მენიუ: ანიმაციით ჩამოდის */
+    .lang-menu {
+        display: flex;
+        visibility: hidden;
+        opacity: 0;
+        transform: translateY(-8px) scale(.96);
+        transform-origin: top right;
+        transition: opacity .2s ease, transform .2s ease, visibility 0s linear .2s;
+        min-width: 190px;
+        padding: 6px;
+        margin-top: 10px;
+        border: none;
+        border-radius: 14px;
+        box-shadow: 0 12px 32px rgba(14,42,71,.25);
+    }
+
+        .lang-menu.show {
+            visibility: visible;
+            opacity: 1;
+            transform: none;
+            transition-delay: 0s;
+        }
+
+    .lang-switch .lang-item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        padding: 12px 14px;
+        border: none;
+        border-radius: 10px;
+        background: transparent;
+        font-size: 15px;
+        font-weight: 600;
+        color: var(--navy);
+    }
+
+        .lang-switch .lang-item:hover {
+            background: var(--bg-light);
+        }
+
+        /* მიმდინარე ენა */
+        .lang-switch .lang-item.is-current {
+            background: #eaf2fd;
+            color: var(--blue-accent);
+        }
+
+            .lang-switch .lang-item.is-current::after {
+                content: "\2713";
+                font-weight: 800;
+            }
+
+    /* პუნქტები სათითაოდ ჩნდება */
+    .lang-menu.show .lang-item {
+        animation: langItemIn .25s ease both;
+    }
+
+        .lang-menu.show .lang-item:nth-child(2) { animation-delay: .05s; }
+        .lang-menu.show .lang-item:nth-child(3) { animation-delay: .1s; }
+}
+
+@keyframes langItemIn {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+    to {
+        opacity: 1;
+        transform: none;
     }
 }
