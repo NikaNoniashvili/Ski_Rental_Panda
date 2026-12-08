@@ -1,0 +1,86 @@
+/* ============================================
+   ენის გადამრთველი (Ka • En • Ru)
+   ============================================ */
+.lang-switch {
+    display: flex;
+    gap: 6px;
+    position: relative;
+}
+
+    .lang-switch button {
+        border: 1px solid #d8e0ea;
+        background: #fff;
+        padding: 5px 10px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: 600;
+        font-size: 13px;
+    }
+
+        .lang-switch button.active {
+            background: var(--navy);
+            color: #fff;
+            border-color: var(--navy);
+        }
+
+.lang-btn {
+    background: #fff;
+    border: 1px solid #d8e0ea;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    white-space: nowrap;
+    transition: all 0.2s;
+}
+
+    .lang-btn:hover {
+        border-color: var(--blue-accent);
+        background: var(--bg-light);
+    }
+
+.lang-menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: #fff;
+    border: 1px solid #d8e0ea;
+    border-radius: 6px;
+    margin-top: 6px;
+    display: none;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+    .lang-menu.show {
+        display: flex;
+    }
+
+.lang-item {
+    background: none;
+    border: none;
+    padding: 10px 16px;
+    text-align: left;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+    .lang-item:hover {
+        background: var(--bg-light);
+    }
+
+    .lang-item:first-child {
+        border-radius: 6px 6px 0 0;
+    }
+
+    .lang-item:last-child {
+        border-radius: 0 0 6px 6px;
+    }
+
+@media (max-width: 768px) {
+    .lang-switch {
+        order: 3;
+    }
+}

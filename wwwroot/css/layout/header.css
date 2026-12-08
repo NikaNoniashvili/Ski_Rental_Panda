@@ -1,0 +1,30 @@
+/* ============================================
+   HEADER (კონტეინერი)
+   ლოგო        -> components/logo.css
+   მენიუ       -> components/nav.css
+   ჰამბურგერი  -> components/hamburger.css
+   ენა         -> components/lang-switch.css
+   ============================================ */
+.site-header {
+    border-bottom: 1px solid #e8edf3;
+    position: sticky;
+    top: 0;
+    background: #fff;
+    z-index: 100;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 14px 24px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+    .header-inner {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+}

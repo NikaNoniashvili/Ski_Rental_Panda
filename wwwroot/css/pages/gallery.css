@@ -1,0 +1,55 @@
+/* ============================================
+   გვერდი: GALLERY  (Views/Home/Gallery.cshtml)
+   ეს გვერდი აჩვენებს rental ბარათებს (id="rental-section")
+   ============================================ */
+.rental-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.rental-card {
+    background: var(--bg-light);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+    .rental-card img {
+        height: 150px;
+        object-fit: cover;
+        width: 100%;
+    }
+
+.rental-card-body {
+    padding: 16px;
+}
+
+    .rental-card-body h3 {
+        margin: 0 0 6px;
+        font-size: 16px;
+    }
+
+    .rental-card-body p {
+        font-size: 13px;
+        color: var(--text-light);
+        margin: 0 0 10px;
+        line-height: 1.5;
+    }
+
+.rental-price {
+    font-weight: 700;
+    color: var(--blue-accent);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+    .rental-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 560px) {
+    .rental-grid {
+        grid-template-columns: 1fr;
+    }
+}

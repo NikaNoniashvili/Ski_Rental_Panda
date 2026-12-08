@@ -1,0 +1,69 @@
+/* ============================================
+   ლოგო (Header-ში): PANDA / SKI RENTAL
+   ============================================ */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    white-space: nowrap;
+}
+
+    .logo img {
+        width: 48px;
+        height: 48px;
+        flex-shrink: 0;
+    }
+
+.logo-text {
+    font-weight: 800;
+    font-size: 16px;
+    line-height: 1.2;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-direction: column;
+}
+
+    .logo-text .panda {
+        display: block;
+        color: #FF1493;
+        font-weight: 700;
+    }
+
+    .logo-text .ski-rental {
+        display: block;
+        color: #FFD700;
+        font-size: 14px;
+        font-weight: 700;
+    }
+
+    .logo-text small {
+        font-weight: 600;
+        font-size: 10px;
+        letter-spacing: 1.5px;
+        color: var(--text-light);
+    }
+
+    .logo-text.light {
+        color: #fff;
+    }
+
+/* ტელეფონი */
+@media (max-width: 768px) {
+    .logo {
+        order: 1;
+        flex: 1 1 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo img {
+        width: 36px !important;
+        height: 36px !important;
+        margin-right: 8px !important;
+    }
+
+    .logo-text {
+        font-size: 14px !important;
+    }
+}

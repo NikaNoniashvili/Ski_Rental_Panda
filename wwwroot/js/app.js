@@ -49,7 +49,7 @@ function renderHeader() {
             <div class="container header-inner">
                 <a class="logo" href="/">
                     <img src="/favicon.ico" alt="Logo" style="width:48px;height:48px;margin-right:10px;" />
-                    <span class="logo-text">
+                    <span class="logo-text" style="display:flex;flex-direction:row;align-items:center;gap:6px;">
                         <span class="panda">PANDA</span>
                         <span class="ski-rental">SKI RENTAL</span>
                     </span>

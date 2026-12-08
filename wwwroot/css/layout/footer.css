@@ -1,0 +1,110 @@
+/* ============================================
+   FOOTER
+   ============================================ */
+.site-footer {
+    background: var(--navy-dark);
+    color: #fff;
+    margin-top: 30px;
+}
+
+.footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 24px;
+}
+
+.footer-info {
+    display: flex;
+    gap: 20px;
+    font-size: 14px;
+    flex-wrap: wrap;
+}
+
+.footer-bottom {
+    text-align: center;
+    font-size: 12px;
+    color: #97a6bb;
+    padding: 12px 0;
+    border-top: 1px solid rgba(255,255,255,.08);
+}
+
+/* Footer ლოგო */
+.footer-logo {
+    display: flex;
+    gap: 8px;
+    font-weight: 800;
+    font-size: 18px;
+    line-height: 1;
+}
+
+.footer-panda {
+    color: #FF1493; /* ვარდისფერი */
+    font-weight: 800;
+}
+
+.footer-ski {
+    color: #FFD700; /* ყვითელი */
+    font-weight: 800;
+}
+
+/* Footer სოციალური ბმულები */
+.footer-social {
+    display: flex;
+    gap: 16px;
+}
+
+    .footer-social a {
+        color: #a9c1e0;
+    }
+
+.social-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 20px;
+    text-decoration: none;
+    transition: all 0.3s;
+    border: none;
+}
+
+    /* Facebook - ლურჯი */
+    .social-link:nth-child(1) {
+        background: #1877F2;
+    }
+
+        .social-link:nth-child(1):hover {
+            background: #0a66c2;
+            transform: scale(1.1);
+        }
+
+    /* Instagram - Gradient */
+    .social-link:nth-child(2) {
+        background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    }
+
+        .social-link:nth-child(2):hover {
+            filter: brightness(1.1);
+            transform: scale(1.1);
+        }
+
+    .social-link span {
+        display: block;
+        font-weight: 700;
+    }
+
+    /* Facebook f */
+    .social-link:nth-child(1) span {
+        font-size: 24px;
+    }
+
+    /* Instagram 📷 */
+    .social-link:nth-child(2) span {
+        font-size: 22px;
+    }

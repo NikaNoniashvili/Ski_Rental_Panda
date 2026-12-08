@@ -1,0 +1,135 @@
+/* ============================================
+   გვერდი: HOME  (Views/Home/Index.cshtml)
+   შედგება: Hero, Gallery preview, Weather
+   ============================================ */
+
+/* ---------- Hero ---------- */
+.hero {
+    color: #fff;
+    padding: 80px 0 50px;
+    text-align: left;
+    background: linear-gradient(rgba(10,25,45,.6), rgba(10,25,45,.6)), url('/images/mountains.jpg') center/cover no-repeat;
+}
+
+    .hero h1 {
+        font-size: 38px;
+        font-weight: 800;
+        margin: 0 0 14px;
+    }
+
+.hero-sub {
+    font-size: 17px;
+    margin: 0 0 30px;
+    color: #e5edf7;
+}
+
+.hero-features {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* ---------- Gallery preview (ფოტოები) ---------- */
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.photo-card {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    aspect-ratio: 4/3;
+    box-shadow: 0 4px 14px rgba(14,42,71,.08);
+}
+
+    .photo-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+.photo-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,.6));
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 20px 10px 8px;
+}
+
+/* ---------- Weather (ამინდი) ---------- */
+.weather-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.weather-card {
+    background: linear-gradient(135deg, #3f7fd6, #2563eb);
+    color: #fff;
+    border-radius: 10px;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.weather-day {
+    font-weight: 700;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.weather-temp {
+    display: flex;
+    justify-content: space-around;
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+.temp-high {
+    font-weight: 700;
+}
+
+.temp-low {
+    opacity: 0.8;
+}
+
+.weather-icon {
+    font-size: 32px;
+    margin: 8px 0;
+}
+
+.weather-desc {
+    font-size: 12px;
+    opacity: 0.9;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+    .photo-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .weather-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 560px) {
+    .photo-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .weather-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

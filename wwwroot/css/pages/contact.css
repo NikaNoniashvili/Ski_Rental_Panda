@@ -1,0 +1,14 @@
+/* ============================================
+   გვერდი: CONTACT  (Views/Home/Contact.cshtml)
+   ============================================ */
+.contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px 0;
+    font-size: 15px;
+}
+
+    .contact-list iframe {
+        border-radius: 10px;
+    }

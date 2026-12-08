@@ -1,0 +1,57 @@
+/* ============================================
+   მთავარი მენიუ (Home / About / Gallery ...)
+   ============================================ */
+.main-nav {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+    .main-nav a {
+        font-weight: 600;
+        font-size: 15px;
+        color: var(--text-dark);
+        text-decoration: none;
+        transition: color 0.2s;
+    }
+
+        .main-nav a:hover,
+        .main-nav a.active {
+            color: var(--blue-accent);
+        }
+
+    .main-nav a.active {
+        font-weight: 700;
+    }
+
+/* ტელეფონი: მენიუ ჩამოშლადია */
+@media (max-width: 768px) {
+    .main-nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #fff;
+        flex-direction: column;
+        gap: 0;
+        border-top: 1px solid #e8edf3;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+        z-index: 999;
+    }
+
+        .main-nav.mobile-open {
+            max-height: 300px;
+            padding: 16px 24px;
+        }
+
+        .main-nav a {
+            padding: 12px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+            .main-nav a:last-child {
+                border-bottom: none;
+            }
+}
